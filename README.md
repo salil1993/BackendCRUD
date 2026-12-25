@@ -14,8 +14,8 @@ A small Node.js and Express REST API that performs create, read, update and dele
 ## Tech stack
 
 - Node.js, Express
-- MySQL (`mysql` driver)
-- `body-parser` for JSON request bodies
+- MySQL (`mysql2` driver)
+- Built-in `express.json()` for JSON request bodies
 
 ## Getting started
 
