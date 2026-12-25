@@ -1,23 +1,33 @@
-# BackendCRUD
+<h1 align="center">🗂️ BackendCRUD</h1>
 
-A small Node.js and Express REST API that performs create, read, update and delete operations on an `employees` table in MySQL.
+<p align="center">
+  <strong>A small Node.js and Express REST API</strong> that performs create, read, update and delete operations on an <code>employees</code> table in MySQL.
+</p>
+
+<p align="center">
+  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-backend-5FA04E?logo=nodedotjs&logoColor=white">
+  <img alt="Express" src="https://img.shields.io/badge/Express-4-000000?logo=express&logoColor=white">
+  <img alt="MySQL" src="https://img.shields.io/badge/MySQL-mysql2-4479A1?logo=mysql&logoColor=white">
+  <img alt="REST API" src="https://img.shields.io/badge/API-REST-blue">
+</p>
 
 ## Features
 
-- `GET /employees` - list all employees
-- `GET /employees/:id` - fetch one employee (404 if not found)
-- `POST /employees` - create an employee (`name`, `email`, `department`)
-- `PUT /employees/:id` - update an employee
-- `DELETE /employees/:id` - delete an employee
+- Full CRUD on employees over a JSON REST API
+- 404 response when an employee is not found
 - Parameterized SQL queries (`?` placeholders)
-
-## Tech stack
-
-- Node.js, Express
-- MySQL (`mysql2` driver)
 - Built-in `express.json()` for JSON request bodies
 
-## Getting started
+## Tech Stack
+
+| Area | Choice |
+| --- | --- |
+| Runtime | Node.js |
+| Framework | Express |
+| Database | MySQL (`mysql2` driver) |
+| Dev tooling | nodemon (`npm run dev`) |
+
+## Getting Started
 
 Prerequisites: Node.js and a running MySQL server.
 
@@ -53,7 +63,17 @@ Prerequisites: Node.js and a running MySQL server.
    curl localhost:3000/employees
    ```
 
-## Project structure
+## API Endpoints
+
+| Method | Path | Description |
+| --- | --- | --- |
+| `GET` | `/employees` | List all employees |
+| `GET` | `/employees/:id` | Fetch one employee (404 if not found) |
+| `POST` | `/employees` | Create an employee (`name`, `email`, `department`) |
+| `PUT` | `/employees/:id` | Update an employee |
+| `DELETE` | `/employees/:id` | Delete an employee |
+
+## Project Structure
 
 ```
 index.js          working employees CRUD API (entry point to run)
@@ -66,6 +86,6 @@ src/index.js      work-in-progress layered Express setup (helmet, cors, morgan, 
 
 `index.js` is the runnable implementation and `npm start` runs it. `src/index.js` is an unused scaffold for a future layered architecture.
 
-## Author
+---
 
-Salil Samdarshy - https://github.com/salil1993
+Built by **[Salil Samdarshy](https://github.com/salil1993)**
