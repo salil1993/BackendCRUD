@@ -40,8 +40,7 @@ Prerequisites: Node.js and a running MySQL server.
    git clone https://github.com/salil1993/BackendCRUD.git
    cd BackendCRUD
    npm install
-   npm install mysql body-parser   # used by index.js; not yet listed in package.json
-   node index.js
+   npm start
    ```
 
    The server listens on `PORT` or 3000. Database settings (host `localhost`, user `root`, empty password, database `employee_management`) are currently hard-coded at the top of `index.js`; edit them to match your MySQL setup.
@@ -65,7 +64,7 @@ src/index.js      work-in-progress layered Express setup (helmet, cors, morgan, 
 
 ## Status
 
-`index.js` is the runnable implementation. `src/index.js` (and the `npm start` / `npm run dev` scripts that point to it) is a scaffold for a future layered architecture and will not start until its referenced modules are added.
+`index.js` is the runnable implementation and `npm start` runs it. `src/index.js` is an unused scaffold for a future layered architecture.
 
 ## Author
 

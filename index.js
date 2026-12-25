@@ -1,6 +1,5 @@
 const express = require('express');
-const bodyParser = require('body-parser');
-const mysql = require('mysql');
+const mysql = require('mysql2');
 
 // Create MySQL connection
 const connection = mysql.createConnection({
@@ -23,7 +22,7 @@ connection.connect((err) => {
 const app = express();
 
 // Middleware
-app.use(bodyParser.json());
+app.use(express.json());
 
 // Routes
 

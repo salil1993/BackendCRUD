@@ -1,45 +1,26 @@
 {
   "name": "backendcrud",
-  "version": "2.0.0",
-  "description": "Production-ready Node.js backend with Express.js and MySQL - CRUD Operations Demo",
-  "main": "src/index.js",
+  "version": "1.0.0",
+  "description": "Employees CRUD REST API built with Express and MySQL",
+  "main": "index.js",
   "scripts": {
-    "start": "NODE_ENV=production node src/index.js",
-    "dev": "NODE_ENV=development nodemon src/index.js",
-    "test": "jest --detectOpenHandles",
-    "test:coverage": "jest --coverage",
-    "lint": "eslint src/",
-    "lint:fix": "eslint src/ --fix",
-    "db:migrate": "node src/db/migrations/migrate.js",
-    "db:seed": "node src/db/seeds/seeders.js"
+    "start": "node index.js",
+    "dev": "nodemon index.js"
   },
   "keywords": [
-    "Node.js",
-    "Express",
-    "MySQL",
-    "CRUD",
-    "REST API",
-    "Backend",
-    "Demo"
+    "nodejs",
+    "express",
+    "mysql",
+    "crud",
+    "rest-api"
   ],
   "author": "Salil Samdarshy",
   "license": "ISC",
   "dependencies": {
     "express": "^4.19.2",
-    "mysql2": "^3.11.3",
-    "dotenv": "^16.4.5",
-    "express-validator": "^7.2.0",
-    "jsonwebtoken": "^9.1.2",
-    "bcryptjs": "^2.4.3",
-    "cors": "^2.8.5",
-    "helmet": "^7.1.0",
-    "morgan": "^1.10.0",
-    "joi": "^17.13.3"
+    "mysql2": "^3.11.3"
   },
   "devDependencies": {
-    "nodemon": "^3.1.0",
-    "jest": "^29.7.0",
-    "eslint": "^8.56.0",
-    "supertest": "^6.3.4"
+    "nodemon": "^3.1.0"
   }
 }
